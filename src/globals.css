@@ -1,0 +1,24 @@
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *)); 
+
+
+
+@font-face {
+  font-family: "Noto Sans", sans-serif;
+    display: swap;
+    /* can be a url or a download .tiff file */
+    src: url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+}
+
+
+@theme {
+  --font-display: "Noto Sans", sans-serif;
+  --color-brand-blue: #0D99FF;
+  --color-brand-yellow: #0072CC;
+  --color-brand-red:#F6F8FC;
+
+}
+
+
+
