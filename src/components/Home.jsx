@@ -1,6 +1,7 @@
 import React from 'react'
 import { useState, useEffect } from 'react'
 import { CloudUpload, Radius, Info } from 'lucide-react'
+import { useNavigate } from 'react-router'
 
 function Home() {
   const [registrationDetails, setRegistrationDetails] = useState({
@@ -23,6 +24,7 @@ function Home() {
     ))
   }
 
+  const navigate = useNavigate()
 
   return (
     <>
@@ -129,7 +131,7 @@ function Home() {
 
 
 
-            <button className='bg-brand-orange text-brand-purple font-bold rounded-md h-[2.3rem]'>Generate My Ticket</button>
+            <button onClick={ ()=>navigate("/confirm")} className='bg-brand-orange  cursor-pointer hover:font-bold hover:text-black text-brand-purple font-bold rounded-md h-[2.3rem]'>Generate My Ticket</button>
           </form>
         </div>
 
